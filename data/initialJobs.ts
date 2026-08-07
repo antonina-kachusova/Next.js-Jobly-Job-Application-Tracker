@@ -1,0 +1,48 @@
+import type { Job } from "@/types/job";
+
+export const initialJobs: Job[] = [
+  {
+    id: "aurora-frontend",
+    company: "Aurora Labs",
+    position: "Junior Frontend Developer",
+    location: "Kyiv, Ukraine · Remote",
+    jobUrl: "https://example.com/jobs/aurora-frontend",
+    status: "interview",
+    dateApplied: "2026-07-04",
+    description: "Build accessible product interfaces with React, TypeScript, HTML, and modern CSS. Collaborate with designers and API developers in a supportive product team.",
+    notes: "Technical interview on Tuesday. Review React hooks, component composition, and accessibility basics.",
+  },
+  {
+    id: "northstar-nextjs",
+    company: "Northstar Digital",
+    position: "Frontend Developer (Next.js)",
+    location: "Warsaw, Poland · Hybrid",
+    jobUrl: "https://example.com/jobs/northstar-nextjs",
+    status: "applied",
+    dateApplied: "2026-07-09",
+    description: "Help create responsive marketing and e-commerce experiences using Next.js, TypeScript, JavaScript, and CSS.",
+    notes: "Application sent with portfolio and a short cover letter. Follow up after one week.",
+  },
+  {
+    id: "pixelcraft-react",
+    company: "PixelCraft Studio",
+    position: "Junior React Developer",
+    location: "Lviv, Ukraine · Remote",
+    jobUrl: "https://example.com/jobs/pixelcraft-react",
+    status: "saved",
+    dateApplied: "",
+    description: "Create reusable React components from Figma designs and maintain clean HTML, CSS, and JavaScript across client projects.",
+    notes: "Tailor the portfolio before applying. Highlight responsive landing pages and TypeScript projects.",
+  },
+  {
+    id: "brightbyte-ui",
+    company: "BrightByte",
+    position: "Junior UI Engineer",
+    location: "Berlin, Germany · Remote",
+    jobUrl: "https://example.com/jobs/brightbyte-ui",
+    status: "offer",
+    dateApplied: "2026-06-18",
+    description: "Join the design systems team to build accessible UI components with React, TypeScript, semantic HTML, and CSS.",
+    notes: "Offer received. Review the contract, start date, equipment budget, and remote-work policy.",
+  },
+];
