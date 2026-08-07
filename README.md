@@ -105,7 +105,7 @@ Requirements: Node.js and npm.
 
 ```bash
 git clone https://github.com/antonina-kachusova/Next.js-Jobly-Job-Application-Tracker.git
-cd nextjs-job-tracker-app
+cd Next.js-Jobly-Job-Application-Tracker
 npm install
 npm run dev
 ```
@@ -236,7 +236,7 @@ utils/                Форматування дат, створення ID і 
 
 ```bash
 git clone https://github.com/antonina-kachusova/Next.js-Jobly-Job-Application-Tracker.git
-cd nextjs-job-tracker-app
+cd Next.js-Jobly-Job-Application-Tracker
 npm install
 npm run dev
 ```
