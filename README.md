@@ -21,6 +21,17 @@ The application works entirely in the browser. It does not require an account or
 - Keep the selected interface language between visits
 - Use the application comfortably on desktop, tablet, and mobile screens
 
+### Technology stack
+- Next.js 16 with App Router
+- React 19
+- TypeScript
+- React hooks and Context API
+- Browser `localStorage`
+- Plain CSS
+- ESLint
+- Vercel
+The project intentionally uses no backend, authentication service, Tailwind CSS, or external component library.
+
 ### Result of the project
 The result is a practical, privacy-friendly workspace that replaces scattered notes and spreadsheets with one focused application. Users can quickly understand where each opportunity stands, find important details, and decide what to do next.
 The project also demonstrates a complete frontend workflow: reusable UI components, typed data, controlled forms, validation, dynamic routing, persistent client-side state, responsive design, and interface localization.
@@ -47,6 +58,7 @@ The project also demonstrates a complete frontend workflow: reusable UI componen
 - Browser `localStorage`
 - Plain CSS
 - ESLint
+- Vercel
 The project intentionally uses no backend, authentication service, Tailwind CSS, or external component library.
 
 ### What I learned
