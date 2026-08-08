@@ -1,15 +1,16 @@
 # Jobly — Job Application Tracker
 
 [English](#english) · [Українська](#ua)
+Live Site:
+https://next-js-jobly-job-application-track.vercel.app/
 
 ## English
-
 Jobly is a responsive job application tracker built with Next.js, React, and TypeScript. It gives job seekers one clear place to save opportunities, monitor application progress, and keep the information they need for interviews and follow-ups.
-
 The application works entirely in the browser. It does not require an account or a backend, and the user's job data remains on their device.
+## Demo
+![Jobly — Job Application Tracker Demo](public/demo/jobly-demo.gif)
 
 ### What users can do
-
 - View all job applications on a responsive dashboard
 - Add new opportunities with company, position, location, URL, date, description, and personal notes
 - Edit existing applications and delete them with a confirmation step
@@ -23,13 +24,10 @@ The application works entirely in the browser. It does not require an account or
 - Use the application comfortably on desktop, tablet, and mobile screens
 
 ### Result of the project
-
 The result is a practical, privacy-friendly workspace that replaces scattered notes and spreadsheets with one focused application. Users can quickly understand where each opportunity stands, find important details, and decide what to do next.
-
 The project also demonstrates a complete frontend workflow: reusable UI components, typed data, controlled forms, validation, dynamic routing, persistent client-side state, responsive design, and interface localization.
 
 ### Main features
-
 - Full create, read, update, and delete workflow for job applications
 - Dynamic job details route using `/jobs/[id]`
 - Controlled React form shared by create and edit flows
@@ -44,7 +42,6 @@ The project also demonstrates a complete frontend workflow: reusable UI componen
 - Responsive layout built without a CSS framework
 
 ### Technology stack
-
 - Next.js 16 with App Router
 - React 19
 - TypeScript
@@ -52,13 +49,10 @@ The project also demonstrates a complete frontend workflow: reusable UI componen
 - Browser `localStorage`
 - Plain CSS
 - ESLint
-
 The project intentionally uses no backend, authentication service, Tailwind CSS, or external component library.
 
 ### What I learned
-
 While building Jobly, I learned how to:
-
 - Structure a multi-page project with the Next.js App Router
 - Create static, dynamic, and custom not-found routes
 - Model application data and component props with TypeScript
@@ -75,7 +69,6 @@ While building Jobly, I learned how to:
 - Verify the project with TypeScript, ESLint, and Next.js build tools
 
 ### Improvements and optimizations
-
 - `useMemo` prevents the filtered application list from being recalculated on unrelated renders
 - A generic `useLocalStorage` hook centralizes browser persistence instead of duplicating storage logic across pages
 - The create and edit experiences reuse the same `JobForm` component
@@ -87,7 +80,6 @@ While building Jobly, I learned how to:
 - Responsive breakpoints adapt navigation, forms, cards, actions, and detail layouts to smaller screens
 
 ### Project structure
-
 ```text
 app/                  Routes, pages, root layout, and global styles
   jobs/               Dashboard, create page, and dynamic details page
@@ -100,20 +92,16 @@ utils/                Date formatting, ID generation, and status helpers
 ```
 
 ### Run locally
-
 Requirements: Node.js and npm.
-
 ```bash
 git clone https://github.com/antonina-kachusova/Next.js-Jobly-Job-Application-Tracker.git
 cd Next.js-Jobly-Job-Application-Tracker
 npm install
 npm run dev
 ```
-
 Open [http://localhost:3000](http://localhost:3000). If port `3000` is already in use, Next.js will display the alternative local address in the terminal.
 
 ### Available scripts
-
 ```bash
 npm run dev      # Start the development server
 npm run lint     # Run ESLint
@@ -122,11 +110,9 @@ npm run start    # Start the production server
 ```
 
 ### Data and privacy
-
 Job applications are stored in the current browser's `localStorage`. They are not uploaded to a server. This makes the project simple and private, but it also means that data is not automatically synchronized between browsers or devices and may be lost if browser storage is cleared.
 
 ### Author
-
 Antonina Kachusova
 
 ---
