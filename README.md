@@ -30,6 +30,7 @@ The application works entirely in the browser. It does not require an account or
 - Plain CSS
 - ESLint
 - Vercel
+  
 The project intentionally uses no backend, authentication service, Tailwind CSS, or external component library.
 
 ### Result of the project
