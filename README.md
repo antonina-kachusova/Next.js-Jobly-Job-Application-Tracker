@@ -1,12 +1,14 @@
 # Jobly — Job Application Tracker
 
 [English](#english) · [Українська](#ua)
+
 Live Site:
 https://next-js-jobly-job-application-track.vercel.app/
 
 ## English
 Jobly is a responsive job application tracker built with Next.js, React, and TypeScript. It gives job seekers one clear place to save opportunities, monitor application progress, and keep the information they need for interviews and follow-ups.
 The application works entirely in the browser. It does not require an account or a backend, and the user's job data remains on their device.
+
 ## Demo
 ![Jobly — Job Application Tracker Demo](public/demo/jobly-demo.gif)
 
